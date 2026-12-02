@@ -1,4 +1,4 @@
-import { Router } from 'express';
+app.use(cors({ exposedHeaders: ['X-Total-Count', 'X-Cache'] }));import { Router } from 'express';
 import bcrypt from 'bcryptjs';
 import jwt from 'jsonwebtoken';
 import { pool } from '../db/pool.js';
